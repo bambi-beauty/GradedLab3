@@ -1,0 +1,37 @@
+body{
+    background-color: rgb(235, 231, 226);
+}
+.profile-card {
+  max-width: 300px;
+  border: 1px solid #f9f8f8;
+  padding: 15px;
+  margin: auto 10px;
+  border-radius: 8px;
+  box-shadow: 1px 1px 5px rgba(20, 0, 0, 0.514);
+  text-align: center;
+  background-color: #f9f8f8;
+
+}
+.profile-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+h1{
+ text-decoration-line: underline;
+ text-decoration-color: black;
+ text-align: center;
+}
+.cards-container {
+  display: flex;
+  justify-content: center;      
+  align-items: center;         
+  gap: 20px;                    
+  flex-wrap: wrap;              
+  padding: 20px;
+}
+p{
+    font-style:italic  ;
+}
